@@ -1,0 +1,1540 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5199
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\BDA Flat\pharma\DigiPharma-live\api
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Drug_License_Verified' on entity type 'Pharmacy_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'GSTIN_Verified' on entity type 'Pharmacy_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Allow_Commercial_Use' on entity type 'Tb_Central_Source' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Allow_Display_To_Customers' on entity type 'Tb_Central_Source' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Allow_Model_Training' on entity type 'Tb_Central_Source' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Licence_Reviewed' on entity type 'Tb_Central_Source' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Share_Alike_Required' on entity type 'Tb_Central_Source' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Delete' on entity type 'Tb_Document_Access' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Edit' on entity type 'Tb_Document_Access' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Current' on entity type 'Tb_Financial_Year' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Seed' on entity type 'Tb_Ocr_Hsn_Hint' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Seed' on entity type 'Tb_Ocr_Manufacturer_Alias' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Seed' on entity type 'Tb_Ocr_Shortform' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Clinic_Module' on entity type 'Tb_Plan_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_OCR_Module' on entity type 'Tb_Plan_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Self_Service' on entity type 'Tb_Plan_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Whatsapp_Module' on entity type 'Tb_Plan_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Sample' on entity type 'Tb_Product_Batch' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Service' on entity type 'Tb_Product_Category_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Service' on entity type 'Tb_Product_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Benefit_Applied' on entity type 'Tb_Referral' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Mandatory' on entity type 'Tb_Report_Filter' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Add' on entity type 'Tb_Role_Menu' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Approve' on entity type 'Tb_Role_Menu' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Delete' on entity type 'Tb_Role_Menu' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Can_Edit' on entity type 'Tb_Role_Menu' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Cancelled' on entity type 'Tb_Supplier_Payment' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Inter_State' on entity type 'Tb_Tax_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Accepted' on entity type 'Tb_Tenant_Consent' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Current' on entity type 'Tb_Tenant_Financial_Year' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Tenant_Admin' on entity type 'Tb_Tenant_User' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Email_Verified' on entity type 'Tb_User_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Mobile_Verified' on entity type 'Tb_User_Master' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Default' on entity type 'Tb_User_Pharmacy' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[20601]
+      The 'bool' property 'Is_Default' on entity type 'Tb_User_Role' is configured with a database-generated default, but has no configured sentinel value. The database-generated default will always be used for inserts when the property has the value 'False', since this is the CLR default for the 'bool' type. Consider using a nullable type, using a nullable backing field, or setting the sentinel value for the property to ensure the database default is used when, and only when, appropriate. See https://aka.ms/efcore-docs-default-values for more information.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (45ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (45ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (34ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (34ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID], [p].[Time_Zone], [p].[Referral_Code]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID], [p].[Time_Zone], [p].[Referral_Code]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID] AS [PharmacyId], [p].[Subscription_ID] AS [Id], [p].[Status], [p].[Start_Date] AS [Start], [p].[End_Date] AS [End], [t].[Plan_Code] AS [PlanCode], [t].[Plan_Name] AS [PlanName], [t].[Plan_Type] AS [PlanType]
+      FROM [Pharmacy_Subscription] AS [p]
+      INNER JOIN [Tb_Plan_Master] AS [t] ON [p].[Plan_ID] = [t].[Plan_ID]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID] AS [PharmacyId], [p].[Subscription_ID] AS [Id], [p].[Status], [p].[Start_Date] AS [Start], [p].[End_Date] AS [End], [t].[Plan_Code] AS [PlanCode], [t].[Plan_Name] AS [PlanName], [t].[Plan_Type] AS [PlanType]
+      FROM [Pharmacy_Subscription] AS [p]
+      INNER JOIN [Tb_Plan_Master] AS [t] ON [p].[Plan_ID] = [t].[Plan_ID]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Pharmacy_ID], [t].[Bills_Done], [t].[Completed_Date], [t].[Current_Batch_ID], [t].[Kind], [t].[Mode], [t].[Products_Done], [t].[Profile_Done], [t].[Racks_Done], [t].[Stock_Done]
+      FROM [Tb_Onboarding_State] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Pharmacy_ID], [t].[Bills_Done], [t].[Completed_Date], [t].[Current_Batch_ID], [t].[Kind], [t].[Mode], [t].[Products_Done], [t].[Profile_Done], [t].[Racks_Done], [t].[Stock_Done]
+      FROM [Tb_Onboarding_State] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Tb_Onboarding_State] SET [Mode] = @p0
+      OUTPUT 1
+      WHERE [Pharmacy_ID] = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Tb_Onboarding_State] SET [Mode] = @p0
+      OUTPUT 1
+      WHERE [Pharmacy_ID] = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Pharmacy_ID], [t].[Bills_Done], [t].[Completed_Date], [t].[Current_Batch_ID], [t].[Kind], [t].[Mode], [t].[Products_Done], [t].[Profile_Done], [t].[Racks_Done], [t].[Stock_Done]
+      FROM [Tb_Onboarding_State] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Pharmacy_ID], [t].[Bills_Done], [t].[Completed_Date], [t].[Current_Batch_ID], [t].[Kind], [t].[Mode], [t].[Products_Done], [t].[Profile_Done], [t].[Racks_Done], [t].[Stock_Done]
+      FROM [Tb_Onboarding_State] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Pharmacy_ID], [p].[Address_Line1], [p].[Address_Line2], [p].[City], [p].[Contact_Person], [p].[Created_Date], [p].[District_ID], [p].[Drug_License_No], [p].[Drug_License_Valid_Upto], [p].[Drug_License_Verified], [p].[Email_ID], [p].[GSTIN], [p].[GSTIN_Verified], [p].[Google_Place_ID], [p].[Is_Active], [p].[Latitude], [p].[Longitude], [p].[Mobile_No], [p].[Modified_Date], [p].[Pharmacy_Code], [p].[Pharmacy_Name], [p].[Pharmacy_Type_ID], [p].[Postal_Code], [p].[Referral_Code], [p].[Tenant_ID], [p].[Time_Zone], [p].[Verified_By], [p].[Verified_Date]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Pharmacy_ID], [p].[Address_Line1], [p].[Address_Line2], [p].[City], [p].[Contact_Person], [p].[Created_Date], [p].[District_ID], [p].[Drug_License_No], [p].[Drug_License_Valid_Upto], [p].[Drug_License_Verified], [p].[Email_ID], [p].[GSTIN], [p].[GSTIN_Verified], [p].[Google_Place_ID], [p].[Is_Active], [p].[Latitude], [p].[Longitude], [p].[Mobile_No], [p].[Modified_Date], [p].[Pharmacy_Code], [p].[Pharmacy_Name], [p].[Pharmacy_Type_ID], [p].[Postal_Code], [p].[Referral_Code], [p].[Tenant_ID], [p].[Time_Zone], [p].[Verified_By], [p].[Verified_Date]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Rack_Master] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Rack_Master] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Import_Bill] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0 AND [t].[Status] = N'Read' AND [t].[File_Name] <> N'Typed in / Excel entry'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Import_Bill] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0 AND [t].[Status] = N'Read' AND [t].[File_Name] <> N'Typed in / Excel entry'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Onboarding_Sheet] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Onboarding_Sheet] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Onboarding_Sheet] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0 AND [t].[Current_Stock] IS NOT NULL AND [t].[Ignored] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__bid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Onboarding_Sheet] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__bid_0 AND [t].[Current_Stock] IS NOT NULL AND [t].[Ignored] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Onboarding_Sheet] AS [t]
+              INNER JOIN [Tb_Import_Batch] AS [t0] ON [t].[Import_Batch_ID] = [t0].[Import_Batch_ID]
+              WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Applied] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Onboarding_Sheet] AS [t]
+              INNER JOIN [Tb_Import_Batch] AS [t0] ON [t].[Import_Batch_ID] = [t0].[Import_Batch_ID]
+              WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Applied] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__batchId_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Pharmacy_ID]
+      FROM [Tb_Import_Batch] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__batchId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[Import_Batch_ID], [t].[Applied_Date], [t].[Created_By], [t].[Created_Date], [t].[Pharmacy_ID], [t].[Status], [t].[Tenant_ID]
+      FROM [Tb_Import_Batch] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__id_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__batch_Pharmacy_ID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Rack_Code], [t].[Rack_Name]
+      FROM [Tb_Rack_Master] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__batch_Pharmacy_ID_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__batchId_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Sheet_Row_ID], [t].[Allowed_Discount_Pct], [t].[Applied], [t].[Batch_ID], [t].[Batch_No], [t].[Bill_Stock], [t].[Current_Stock], [t].[Expiry_Date], [t].[Ignored], [t].[Import_Batch_ID], [t].[Mrp], [t].[Packing], [t].[Product_ID], [t].[Product_Name], [t].[Purchase_Rate], [t].[Rack_Code], [t].[Supplier_Name]
+      FROM [Tb_Onboarding_Sheet] AS [t]
+      WHERE [t].[Import_Batch_ID] = @__batchId_0
+      ORDER BY [t].[Product_Name], [t].[Expiry_Date]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Supplier_Name]
+      FROM [Tb_Supplier_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+      ORDER BY [t].[Supplier_Name]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_Name]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+      ORDER BY [t].[Manufacturer_Name]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Rack_Code], [t].[Rack_Name]
+      FROM [Tb_Rack_Master] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+      ORDER BY [t].[Rack_Name]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (32ms) [Parameters=[@__id_0='?' (Size = 100), @__email_1='?' (Size = 200), @__email_1_1='?' (Size = 100)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[Is_Active] = CAST(1 AS bit) AND ([t].[Login_ID] = @__id_0 OR [t].[Email_ID] = @__email_1 OR [t].[Login_ID] = @__email_1_1)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@__user_User_ID_0='?' (DbType = Int64), @__since_1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Login_History] AS [t]
+      WHERE [t].[User_ID] = @__user_User_ID_0 AND [t].[Status] = N'FAILED' AND [t].[Login_Date] >= @__since_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@p1='?' (DbType = Int64), @p0='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Tb_User_Master] SET [Last_Login] = @p0
+      OUTPUT 1
+      WHERE [User_ID] = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 300), @p1='?' (Size = 50), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Tb_Login_History] ([Device_Info], [IP_Address], [Login_Date], [Logout_Date], [User_ID])
+      OUTPUT INSERTED.[Login_History_ID], INSERTED.[Status]
+      VALUES (@p0, @p1, @p2, @p3, @p4);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID], [p].[Pharmacy_Code], [p].[Pharmacy_Name], [p].[Tenant_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Is_Active] = CAST(1 AS bit) AND [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+      ORDER BY [p].[Pharmacy_Name]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (64ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID], [p].[Time_Zone], [p].[Referral_Code]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (47ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID] AS [PharmacyId], [p].[Subscription_ID] AS [Id], [p].[Status], [p].[Start_Date] AS [Start], [p].[End_Date] AS [End], [t].[Plan_Code] AS [PlanCode], [t].[Plan_Name] AS [PlanName], [t].[Plan_Type] AS [PlanType]
+      FROM [Pharmacy_Subscription] AS [p]
+      INNER JOIN [Tb_Plan_Master] AS [t] ON [p].[Plan_ID] = [t].[Plan_ID]
+      WHERE [p].[Pharmacy_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [t].[User_ID], [t].[Login_ID], [t].[User_Name], [t].[Is_Active]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Role_Code]
+      FROM [Tb_User_Role] AS [t]
+      INNER JOIN [Tb_Role_Master] AS [t0] ON [t].[Role_ID] = [t0].[Role_ID]
+      WHERE [t].[User_ID] = @__uid_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__uid_0='?' (DbType = Int64)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Tenant_ID]
+      FROM [Tb_Tenant_User] AS [t]
+      WHERE [t].[User_ID] = @__uid_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Tb_Tenant_Master] AS [t]
+              WHERE [t].[Tenant_ID] = @__tenantId_Value_0 AND [t].[Is_Active] = CAST(1 AS bit)) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tid_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [p].[Pharmacy_ID]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tid_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__roleCodes_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Menu_Code], [t0].[Menu_Name], [t0].[Display_Order], [t].[Can_View], [t].[Can_Add], [t].[Can_Edit], [t].[Can_Delete], [t].[Can_Approve]
+      FROM [Tb_Role_Menu] AS [t]
+      INNER JOIN [Tb_Menu] AS [t0] ON [t].[Menu_ID] = [t0].[Menu_ID]
+      INNER JOIN [Tb_Role_Master] AS [t1] ON [t].[Role_ID] = [t1].[Role_ID]
+      WHERE [t1].[Role_Code] IN (
+          SELECT [r].[value]
+          FROM OPENJSON(@__roleCodes_0) WITH ([value] nvarchar(20) '$') AS [r]
+      ) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Parent_Menu_ID] IS NULL
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Tenant_ID] = @__tenantId_0 AND [p].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit) AND [t].[Is_Service] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Supplier_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Customer_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0 AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__ph_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Pharmacy_Stock] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__ph_0 AND [t].[Quantity] > 0.0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__ph_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__ph_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__ph_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__ph_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+warn: Microsoft.EntityFrameworkCore.Query[10102]
+      The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Bill_Date] AS [BillDate], COALESCE([t].[Net_Amount], 0.0) AS [Net]
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM(COALESCE([t].[Net_Amount], 0.0)), 0.0)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COUNT(*)
+      FROM [Tb_Sales_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Bill_Date] >= @__fromUtc_1 AND [t].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__from_1='?' (DbType = DateTime2), @__toExclusive_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT COALESCE(SUM([t].[Net_Amount]), 0.0)
+      FROM [Tb_Purchase_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Invoice_Date] >= @__from_1 AND [t].[Invoice_Date] < @__toExclusive_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__q_PharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__q_PharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_3='?' (DbType = Int32), @__pharmacyId_0='?' (DbType = Int32), @__fromUtc_1='?' (DbType = DateTime2), @__toUtc_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(@__p_3) [t0].[Sales_ID] AS [SalesId], [t0].[Bill_Date] AS [BillDate], [t1].[Product_ID] AS [ProductId], [t1].[Product_Name] AS [ProductName], [t1].[Product_Category_ID] AS [CategoryId], [t1].[Manufacturer_ID] AS [ManufacturerId], [t1].[Is_Service] AS [IsService], [t].[Quantity], [t].[Taxable_Amount] AS [Taxable], [t].[Amount], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[Purchase_Rate]
+      END AS [PurchaseRate], CASE
+          WHEN [t2].[Batch_ID] IS NULL THEN 0.0
+          ELSE [t2].[MRP]
+      END AS [Mrp], [t0].[Created_By] AS [UserId], [t0].[Customer_Type_ID] AS [CustomerTypeId]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      INNER JOIN [Tb_Product_Master] AS [t1] ON [t].[Product_ID] = [t1].[Product_ID]
+      LEFT JOIN [Tb_Product_Batch] AS [t2] ON [t].[Batch_ID] = [t2].[Batch_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__fromUtc_1 AND [t0].[Bill_Date] < @__toUtc_2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__makerIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [m].[value]
+          FROM OPENJSON(@__makerIds_0) WITH ([value] int '$') AS [m]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userIds_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[User_ID], [t].[Created_Date], [t].[Email_ID], [t].[Email_Verified], [t].[Email_Verified_Date], [t].[Is_Active], [t].[Last_Login], [t].[Login_ID], [t].[Mobile_No], [t].[Mobile_Verified], [t].[Mobile_Verified_Date], [t].[Modified_Date], [t].[Password_Hash], [t].[User_Name]
+      FROM [Tb_User_Master] AS [t]
+      WHERE [t].[User_ID] IN (
+          SELECT [u].[value]
+          FROM OPENJSON(@__userIds_0) WITH ([value] bigint '$') AS [u]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Customer_Type_ID], [t].[Created_Date], [t].[Customer_Type_Code], [t].[Customer_Type_Name], [t].[Is_Active], [t].[Sort_Order]
+      FROM [Tb_Customer_Type_Master] AS [t]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_ID], [t].[Quantity], [t0].[Purchase_Rate], [t0].[MRP], [t0].[Expiry_Date]
+      FROM [Tb_Pharmacy_Stock] AS [t]
+      INNER JOIN [Tb_Product_Batch] AS [t0] ON [t].[Batch_ID] = [t0].[Batch_ID]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Quantity] > 0.0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__sinceUtc_1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT DISTINCT [t].[Product_ID]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__sinceUtc_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Pharmacy_Product_ID], [t].[Allowed_Discount_Pct], [t].[Created_Date], [t].[Details_Confirmed], [t].[Is_Active], [t].[Max_Stock_Level], [t].[Min_Stock_Level], [t].[Modified_Date], [t].[Pharmacy_ID], [t].[Product_ID], [t].[Rack_ID], [t].[Reorder_Level], [t].[Selling_Price], [t0].[Product_Name], [t0].[Product_Category_ID], [t0].[Manufacturer_ID]
+      FROM [Tb_Pharmacy_Product] AS [t]
+      INNER JOIN [Tb_Product_Master] AS [t0] ON [t].[Product_ID] = [t0].[Product_ID]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Is_Active] = CAST(1 AS bit) AND [t0].[Is_Active] = CAST(1 AS bit) AND [t0].[Is_Service] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (38ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__productIds_1='?' (Size = 4000), @__today_2='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_ID] AS [Key], COALESCE(SUM([t].[Quantity]), 0.0) AS [Qty]
+      FROM [Tb_Pharmacy_Stock] AS [t]
+      INNER JOIN [Tb_Product_Batch] AS [t0] ON [t].[Batch_ID] = [t0].[Batch_ID]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Product_ID] IN (
+          SELECT [p].[value]
+          FROM OPENJSON(@__productIds_1) WITH ([value] bigint '$') AS [p]
+      ) AND [t0].[Expiry_Date] >= @__today_2
+      GROUP BY [t].[Product_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (41ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__productIds_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_ID], [t].[Purchase_Detail_ID], [t0].[Invoice_Date], [t1].[Supplier_Name], [t].[Taxable_Amount], [t].[Quantity], [t].[Free_Quantity]
+      FROM [Tb_Purchase_Detail] AS [t]
+      INNER JOIN [Tb_Purchase_Header] AS [t0] ON [t].[Purchase_ID] = [t0].[Purchase_ID]
+      INNER JOIN [Tb_Supplier_Master] AS [t1] ON [t0].[Supplier_ID] = [t1].[Supplier_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Product_ID] IN (
+          SELECT [p].[value]
+          FROM OPENJSON(@__productIds_1) WITH ([value] bigint '$') AS [p]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (33ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__since_1='?' (DbType = DateTime2), @__productIds_2='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_ID] AS [Key], COALESCE(SUM([t].[Quantity]), 0.0) AS [Qty]
+      FROM [Tb_Sales_Detail] AS [t]
+      INNER JOIN [Tb_Sales_Header] AS [t0] ON [t].[Sales_ID] = [t0].[Sales_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Bill_Date] >= @__since_1 AND [t].[Product_ID] IN (
+          SELECT [p].[value]
+          FROM OPENJSON(@__productIds_2) WITH ([value] bigint '$') AS [p]
+      )
+      GROUP BY [t].[Product_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE (([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1) AND [t].[Is_Active] = CAST(1 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID], [t].[Category_Code], [t].[Category_Name], [t].[Created_Date], [t].[Description], [t].[Is_Active], [t].[Is_Service], [t].[Modified_Date], [t].[Owner_Tenant_ID], [t].[Parent_Category_ID]
+      FROM [Tb_Product_Category_Master] AS [t]
+      WHERE ([t].[Owner_Tenant_ID] IS NULL AND ([t].[Product_Category_ID] IN (
+          SELECT [t0].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t0]
+          WHERE [t0].[Tenant_ID] = @__tenantId_0 AND [t0].[Is_Active] = CAST(1 AS bit)
+      ) OR ([t].[Parent_Category_ID] IS NOT NULL AND [t].[Parent_Category_ID] IN (
+          SELECT [t1].[Product_Category_ID]
+          FROM [Tb_Product_Category2Tenant] AS [t1]
+          WHERE [t1].[Tenant_ID] = @__tenantId_0 AND [t1].[Is_Active] = CAST(1 AS bit)
+      )))) OR [t].[Owner_Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__tenantId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Product_Category_ID] AS [Key], COUNT(*) AS [N]
+      FROM [Tb_Product_Master] AS [t]
+      WHERE [t].[Tenant_ID] = @__tenantId_0
+      GROUP BY [t].[Product_Category_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Manufacturer_ID], [t].[Address], [t].[Contact_Person], [t].[Created_Date], [t].[Email_ID], [t].[GSTIN], [t].[Is_Active], [t].[Manufacturer_Name], [t].[Mobile_No], [t].[Tenant_ID]
+      FROM [Tb_Manufacturer_Master] AS [t]
+      WHERE [t].[Manufacturer_ID] IN (
+          SELECT [i].[value]
+          FROM OPENJSON(@__ids_0) WITH ([value] int '$') AS [i]
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT TOP(1) [p].[Tenant_ID], [p].[Time_Zone]
+      FROM [Pharmacy_Master] AS [p]
+      WHERE [p].[Pharmacy_ID] = @__pharmacyId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Purchase_ID] AS [PurchaseId], COALESCE(SUM([t].[Amount]), 0.0) AS [Paid], COUNT(*) AS [Count]
+      FROM [Tb_Supplier_Payment_Allocation] AS [t]
+      INNER JOIN [Tb_Supplier_Payment] AS [t0] ON [t].[Supplier_Payment_ID] = [t0].[Supplier_Payment_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Is_Cancelled] = CAST(0 AS bit)
+      GROUP BY [t].[Purchase_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Purchase_ID] AS [PurchaseId], COALESCE(SUM([t].[Net_Amount]), 0.0) AS [Credit]
+      FROM [Tb_Purchase_Return_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Purchase_ID] IS NOT NULL
+      GROUP BY [t].[Purchase_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32), @__tenantId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Purchase_ID], [t].[Invoice_No], [t].[Invoice_Date], [t].[Supplier_ID], [t0].[Supplier_Name], [t0].[Credit_Days], [t].[Net_Amount]
+      FROM [Tb_Purchase_Header] AS [t]
+      INNER JOIN [Tb_Supplier_Master] AS [t0] ON [t].[Supplier_ID] = [t0].[Supplier_ID]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Tenant_ID] = @__tenantId_1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Supplier_Payment_ID], [t].[Amount], [t].[Cancelled_By], [t].[Cancelled_Date], [t].[Created_By], [t].[Created_Date], [t].[Is_Cancelled], [t].[Payment_Date], [t].[Payment_Mode_ID], [t].[Payment_No], [t].[Pharmacy_ID], [t].[Reference], [t].[Remarks], [t].[Supplier_ID]
+      FROM [Tb_Supplier_Payment] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0 AND [t].[Is_Cancelled] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t0].[Supplier_ID] AS [Key], COALESCE(SUM([t].[Amount]), 0.0) AS [Sum]
+      FROM [Tb_Supplier_Payment_Allocation] AS [t]
+      INNER JOIN [Tb_Supplier_Payment] AS [t0] ON [t].[Supplier_Payment_ID] = [t0].[Supplier_Payment_ID]
+      WHERE [t0].[Pharmacy_ID] = @__pharmacyId_0 AND [t0].[Is_Cancelled] = CAST(0 AS bit)
+      GROUP BY [t0].[Supplier_ID]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@__pharmacyId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='60']
+      SELECT [t].[Supplier_ID] AS [Key], COALESCE(SUM([t].[Net_Amount]), 0.0) AS [Sum]
+      FROM [Tb_Purchase_Return_Header] AS [t]
+      WHERE [t].[Pharmacy_ID] = @__pharmacyId_0
+      GROUP BY [t].[Supplier_ID]

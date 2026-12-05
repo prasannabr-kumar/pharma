@@ -1,0 +1,22 @@
+﻿{
+    "Urls":  "http://localhost:5199",
+    "Jwt":  {
+                "Key":  "ZklOpr2sCMl33GnUoK+n6wbmgndTqj3P2w5znxHkordRs+l1b5YvHANClrBl1hTo"
+            },
+    "Cors":  {
+                 "AllowedOrigins":  [
+                                        "http://localhost:8080",
+                                        "http://192.168.1.25:8080",
+                                        "http://192.168.1.4:8080"
+                                    ]
+             },
+    "Hosting":  {
+                    "UseForwardedHeaders":  true
+                },
+    "MlBills":  {
+                    "BaseUrl":  "http://localhost:8088",
+                    "ApiKey":  "cd9b9ebe-7fd7-4c9a-a9d5-7fb54e27b96491333d6b-cf32-4dd8-bf38-370ac6e4f4fb",
+                    "Enabled":  "true"
+                }
+}
+
